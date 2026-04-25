@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Response Validator Tool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>API Response Validator Tool</h1>
+    <p class="subtitle">Test API status codes, response time, and JSON structure</p>
+
+    <div class="card">
+      <label>API URL</label>
+      <input 
+        type="text" 
+        id="apiUrl" 
+        placeholder="https://jsonplaceholder.typicode.com/users/1" 
+      />
+
+      <label>Request Method</label>
+      <select id="method">
+        <option value="GET">GET</option>
+        <option value="POST">POST</option>
+      </select>
+
+      <label>Expected Status Code</label>
+      <input type="number" id="expectedStatus" placeholder="200" />
+
+      <label>Expected JSON Keys</label>
+      <input 
+        type="text" 
+        id="expectedKeys" 
+        placeholder="id,name,email"
+      />
+
+      <button onclick="validateAPI()">Validate API</button>
+    </div>
+
+    <div id="result" class="result-box"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
